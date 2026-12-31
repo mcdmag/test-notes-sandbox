@@ -1,0 +1,6 @@
+apples
+pears
+plums
+cherries
+quinces
+figs
