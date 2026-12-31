@@ -2,7 +2,7 @@ Line 1: the made-up gardener waters pot number 1 before breakfast.
 Line 2: the made-up gardener waters pot number 2 before breakfast.
 Line 3: the made-up gardener waters pot number 3 before breakfast.
 Line 4: the made-up gardener waters pot number 4 before breakfast.
-Line 5: the made-up gardener waters pot number 5 before breakfast.
+Line 5: the made-up gardener waters pot number 5 after a very long and unhurried breakfast that goes on and on so this line is wider than a phone screen by a good margin indeed.
 Line 6: the made-up gardener waters pot number 6 before breakfast.
 Line 7: the made-up gardener waters pot number 7 before breakfast.
 Line 8: the made-up gardener waters pot number 8 before breakfast.
@@ -58,7 +58,7 @@ Line 57: the made-up gardener waters pot number 57 before breakfast.
 Line 58: the made-up gardener waters pot number 58 before breakfast.
 Line 59: the made-up gardener waters pot number 59 before breakfast.
 Line 60: the made-up gardener waters pot number 60 before breakfast.
-Line 61: the made-up gardener waters pot number 61 before breakfast.
+Line 61: the made-up gardener skips pot number 61 today.
 Line 62: the made-up gardener waters pot number 62 before breakfast.
 Line 63: the made-up gardener waters pot number 63 before breakfast.
 Line 64: the made-up gardener waters pot number 64 before breakfast.
@@ -113,7 +113,7 @@ Line 112: the made-up gardener waters pot number 112 before breakfast.
 Line 113: the made-up gardener waters pot number 113 before breakfast.
 Line 114: the made-up gardener waters pot number 114 before breakfast.
 Line 115: the made-up gardener waters pot number 115 before breakfast.
-Line 116: the made-up gardener waters pot number 116 before breakfast.
+Line 116: the made-up gardener sings to pot number 116.
 Line 117: the made-up gardener waters pot number 117 before breakfast.
 Line 118: the made-up gardener waters pot number 118 before breakfast.
 Line 119: the made-up gardener waters pot number 119 before breakfast.
